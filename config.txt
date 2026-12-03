@@ -10,4 +10,4 @@ MONEDA=PEN
 
 # Día en que se ejecuta sola (siempre a las 08h00 de Ecuador).
 # Opciones: lunes, martes, miercoles, jueves, viernes, sabado, domingo, todos
-DIA=lunes
+DIA=martes
